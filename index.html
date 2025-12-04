@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>XII Rekayasa Perangkat Lunak</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <div class="brand-badge" aria-hidden="true"></div>
+        <span>XII PPLG II</span>
+      </a>
+
+      <div class="nav-links desktop-only">
+        <a href="#beranda" class="btn">Beranda</a>
+        <a href="#biodata" class="btn">Biodata Siswa</a>
+        <a href="#album" class="btn">Album PPLG</a>
+      </div>
+
+      <div class="hamburger" onclick="openMenu()">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+
+    </div>
+  </nav>
+
+  <div id="mobileMenu" class="mobile-menu">
+
+    <div class="menu-header">
+      <span class="close-menu" onclick="closeMenu()">
+        <i class="fa-solid fa-xmark"></i>
+      </span>
+    </div>
+
+    <ul class="mobile-menu-list">
+      <li><a href="#beranda" onclick="closeMenu()">Beranda</a></li>
+      <li><a href="#biodata" onclick="closeMenu()">Biodata Siswa</a></li>
+      <li><a href="#album" onclick="closeMenu()">Album PPLG</a></li>
+    </ul>
+
+  </div>
+
+  <!-- HERO -->
+  <header class="hero load-animation reveal">
+    <div class="container">
+      <div class="eyebrow">Website kelas xii rekayasa perangkat lunak</div>
+      <h1>Selamat datang di Profil Kelas XII PPLG II</h1>
+      <p>Kelas yang berdedikasi untuk pembelajaran Software Engineering berkualitas</p>
+  </header>
+
+  <main>
+    <section id="beranda" class="main load-animation reveal">
+      <div class="main-photo">
+        <img src="assets/gambar/gambar2.jpg" alt="Foto siswa Kelas XII PPLG I di depan SMK Negeri 1 Bojong" />
+        <div class="caption">
+          <span>SMK NEGERI 1 BOJONG • Purwakarta</span>
+          <span class="badge">Kelas XII PPLG II</span>
+        </div>
+      </div>
+
+      <div class="main-content">
+        <h1>Pengembangan Perangkat Lunak dan Gim</h1>
+        <h2>Kelas XII Pengembangan Perangkat Lunak dan Gim II</h2>
+
+        <p>
+          Kelas XII PPLG II adalah salah satu kelas pada jurusan Pengembangan Perangkat Lunak dan Gim di
+          SMK Negeri 1 Bojong Purwakarta. Melalui proses pembelajaran terarah dan proyek berkelanjutan,
+          kelas XII PPLG II terus meningkatkan kompetensi teknologi serta membangun karakter yang siap
+          menghadapi perkembangan industri masa kini dan mendatang.
+        </p>
+
+        <ul class="values">
+          <li>CERDAS</li>
+          <li>BERKARAKTER</li>
+          <li>DISIPLIN</li>
+          <li>BERTANGGUNG JAWAB</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <section class="section load-animation reveal">
+    <div class="container">
+
+      <div class="stats-grid">
+
+        <div class="stat-card reveal">
+          <div class="stat-icon" style="background: rgba(255,0,0,0.15);">
+            <img src="assets/icon/chat.png" alt="Guru Produktif" />
+          </div>
+          <h2>4</h2>
+          <p>Guru Produktif</p>
+        </div>
+
+        <div class="stat-card reveal">
+          <div class="stat-icon" style="background: rgba(255,128,0,0.15);">
+            <img src="assets/icon/book.png" alt="Mata Pelajaran" />
+          </div>
+          <h2>13</h2>
+          <p>Mata Pelajaran</p>
+        </div>
+
+        <div class="stat-card reveal">
+          <div class="stat-icon" style="background: rgba(0,255,128,0.15);">
+            <img src="assets/icon/man.png" alt="Murid Laki-laki" />
+          </div>
+          <h2>18</h2>
+          <p>Murid Laki-laki</p>
+        </div>
+
+        <div class="stat-card reveal">
+          <div class="stat-icon" style="background: rgba(255,0,128,0.15);">
+            <img src="assets/icon/woman.png" alt="Murid Perempuan" />
+          </div>
+          <h2>14</h2>
+          <p>Murid Perempuan</p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- BIODATA SISWA -->
+  <section id="biodata" class="section about load-animation reveal" style="text-align:center;">
+    <div class="container">
+      <h2 class="section-title">BIODATA SISWA</h2>
+      <p class="section-subtitle">Biodata Siswa Kelas XII PPLG I</p>
+
+      <div class="table-wrapper">
+        <table class="biodata-table">
+          <thead>
+            <tr>
+              <th>No</th>
+              <th>NIS</th>
+              <th>Jenis Kelamin</th>
+              <th>Nama</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>1</td><td>123006169</td><td>Laki-laki</td><td>Abdul Rohman</td></tr>
+            <tr><td>2</td><td>123006170</td><td>Laki-laki</td><td>Adam Evareno</td></tr>
+            <tr><td>3</td><td>123006171</td><td>Laki-laki</td><td>Ahmad Maulana</td></tr>
+            <tr><td>4</td><td>123006172</td><td>Laki-laki</td><td>Aldi Adriansyah</td></tr>
+            <tr><td>5</td><td>123006173</td><td>Laki-laki</td><td>Alfian</td></tr>
+            <tr><td>6</td><td>123006174</td><td>Laki-laki</td><td>Andra Anugrah Ilahi</td></tr>
+            <tr><td>7</td><td>123006175</td><td>Laki-laki</td><td>Deri Setiawan</td></tr>
+            <tr><td>8</td><td>123006176</td><td>Perempuan</td><td>Farha Isnaeni Maulida</td></tr>
+            <tr><td>9</td><td>123006177</td><td>Laki-laki</td><td>Ferdiansyah</td></tr>
+            <tr><td>10</td><td>123006178</td><td>Perempuan</td><td>Herna</td></tr>
+            <tr><td>11</td><td>123006179</td><td>Peremouan</td><td>Holidah Yulian</td></tr>
+            <tr><td>12</td><td>123006180</td><td>Laki-laki</td><td>Ilham Pratama</td></tr>
+            <tr><td>13</td><td>123006181</td><td>Perempuan</td><td>Klaudia Regina</td></tr>
+            <tr><td>14</td><td>123006182</td><td>Perempuan</td><td>Linnisa Habsoh</td></tr>
+            <tr><td>15</td><td>123006183</td><td>Perempuan</td><td>Mia Rizkyah</td></tr>
+            <tr><td>16</td><td>123006184</td><td>Laki-laki</td><td>Muhammad Nurul Haq</td></tr>
+            <tr><td>17</td><td>123006185</td><td>Laki-laki</td><td>Muhammad Ramdhani</td></tr>
+            <tr><td>18</td><td>123006186</td><td>Laki-laki</td><td>Muhammad Azzis</td></tr>
+            <tr><td>19</td><td>123006187</td><td>Laki-laki</td><td>Muhammad Firman Maulana</td></tr>
+            <tr><td>20</td><td>123006188</td><td>Laki-laki</td><td>Muhammad Zakariya El Salami</td></tr>
+            <tr><td>21</td><td>123006189</td><td>Laki-laki</td><td>Noval Syamsul Asy'ari</td></tr>
+            <tr><td>22</td><td>123006190</td><td>Perempuan</td><td>Nuraeni</td></tr>
+            <tr><td>23</td><td>123006191</td><td>Perempuan</td><td>Nurul Wulan Agustin</td></tr>
+            <tr><td>24</td><td>123006192</td><td>Laki-laki</td><td>Padalnudin</td></tr>
+            <tr><td>25</td><td>123006193</td><td>Perempuan</td><td>Regina Julianti</td></tr>
+            <tr><td>26</td><td>123006194</td><td>Laki-laki</td><td>Retno Agis Maulana</td></tr>
+            <tr><td>27</td><td>123006195</td><td>Perempuan</td><td>Salsa</td></tr>
+            <tr><td>28</td><td>123006196</td><td>Laki-laki</td><td>Septiady Nurfatrullah Mulyadi</td></tr>
+            <tr><td>29</td><td>123006197</td><td>Perempuan</td><td>Shabrina Qirania Rabbani</td></tr>
+            <tr><td>30</td><td>123006198</td><td>Perempuan</td><td>Silva Habsa Nursabila</td></tr>
+            <tr><td>31</td><td>123006199</td><td>Perempuan</td><td>Siti Sabilah</td></tr>
+            <tr><td>32</td><td>123006200</td><td>Perempuan</td><td>Windi Ghaisa Rizqi</td></tr>
+            <tr><td>33</td><td>123006201</td><td>Perempuan</td><td>Zahra Khoerunnisa</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+    </div>
+  </section>
+
+    <!-- STRUKTUR ORGANISASI -->
+    <section class="section load-animation reveal" id="struktur">
+      <div class="container">
+        <h2 style="text-align:center;">STRUKTUR ORGANISASI</h2>
+        <div class="grid grid-2" style="margin-top:40px; gap:40px;">
+          <article class="org-card reveal">
+            <div class="icon">
+              <i class="fa-solid fa-chalkboard-user"></i>
+            </div>
+            <h3>Deni Subianto S.Kom</h3>
+            <p>Bapak Deni Subianto adalah wali kelas XII PPLG II.</p>
+          </article>
+
+          <article class="org-card reveal">
+            <div class="icon">
+              <i class="fa-solid fa-user"></i>
+            </div>
+            <h3>Muhammad Nurul Haq</h3>
+            <p>Muhammad Nurul Haq adalah Ketua kelas XII PPLG II.</p>
+          </article>
+
+          <article class="org-card reveal">
+            <div class="icon">
+              <i class="fa-solid fa-coins"></i>
+            </div>
+            <h3>Silva Habsa Nursabila</h3>
+            <p>Silva Habsa Nursabila adalah Bendahara kelas XII PPLG II.</p>
+          </article>
+
+          <article class="org-card reveal">
+            <div class="icon">
+              <i class="fa-solid fa-book"></i>
+            </div>
+            <h3>Regina Julianti</h3>
+            <p>Regina Julianti adalah Sekretaris kelas XII PPLG II.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+  <!-- Album -->
+  <section id="album" class="section load-animation reveal">
+    <div class="container">
+      <h2 style="text-align:center; margin-bottom:40px;">GALLERY PPLG</h2>
+
+      <!-- MENU FILTER -->
+      <div class="filter-menu">
+        <button class="filter-btn active" data-filter="all">All PPLG</button>
+        <button class="filter-btn" data-filter="putih abu">Putih Abu</button>
+        <button class="filter-btn" data-filter="mabim">Mabim</button>
+        <button class="filter-btn" data-filter="taruna">Taruna</button>
+        <button class="filter-btn" data-filter="kunjin">Kunjin</button>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item" data-index="0" data-category="kunjin">
+          <img src="assets/gambar/gambar1.jpg" alt="foto1">
+          <div class="overlay"><span>Capturing Moments</span></div>
+        </div>
+
+        <div class="gallery-item" data-index="1" data-category="taruna">
+          <img src="assets/gambar/gambar2.jpg" alt="foto2">
+          <div class="overlay"><span>Capturing Moments</span></div>
+        </div>
+
+        <div class="gallery-item" data-index="2" data-category="taruna">
+          <img src="assets/gambar/gambar3.jpg" alt="foto3">
+          <div class="overlay"><span>Capturing Moments</span></div>
+        </div>
+
+        <div class="gallery-item" data-index="3" data-category="putih abu">
+          <img src="assets/gambar/gambar4.jpg" alt="foto4">
+          <div class="overlay"><span>Capturing Moments</span></div>
+        </div>
+
+        <div class="gallery-item" data-index="4" data-category="putih abu">
+          <img src="assets/gambar/gambar5.jpg" alt="foto5">
+          <div class="overlay"><span>Capturing Moments</span></div>
+        </div>
+
+        <div class="gallery-item" data-index="5" data-category="mabim">
+          <img src="assets/gambar/gambar6.jpg" alt="foto6">
+          <div class="overlay"><span>Capturing Moments</span></div>
+        </div>
+
+        <div class="gallery-item" data-index="6" data-category="mabim">
+          <img src="assets/gambar/gambar7.jpg" alt="foto7">
+          <div class="overlay"><span>Capturing Moments</span></div>
+        </div>
+
+        <div class="gallery-item" data-index="7" data-category="putih abu">
+          <img src="assets/gambar/gambar8.jpg" alt="foto8">
+          <div class="overlay"><span>Capturing Moments</span></div>
+        </div>
+
+        <div class="gallery-item" data-index="8" data-category="mabim">
+          <img src="assets/gambar/gambar9.jpg" alt="foto9">
+          <div class="overlay"><span>Capturing Moments</span></div>
+        </div>
+
+        <div class="gallery-item" data-index="9" data-category="mabim">
+          <img src="assets/gambar/gambar10.jpg" alt="foto10">
+          <div class="overlay"><span>Capturing Moments</span></div>
+        </div>
+
+        <div class="gallery-item" data-index="10" data-category="mabim">
+          <img src="assets/gambar/gambar11.jpg" alt="foto11">
+          <div class="overlay"><span>Capturing Moments</span></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  
+  <!-- LIGHTBOX -->
+  <div id="lightbox" class="lightbox">
+    <span class="close">&times;</span>
+    <img class="lightbox-img" id="lightbox-img">
+    <div class="nav-btn prev">&#10094;</div>
+    <div class="nav-btn next">&#10095;</div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer-section load-animation reveal">
+    <div class="container">
+      <hr class="footer-line">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>XII PPLG II</h3>
+          <p>Website Kelas XII PPLG II.</p>
+
+          <div class="footer-social">
+            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Useful Links</h4>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="#biodata">Biodata Siswa</a></li>
+            <li><a href="#struktur">Struktur Organisasi</a></li>
+            <li><a href="#album">Gallery PPLG</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <p>Deni Subianto S.Kom</p>
+          <p>Kecamatan Bojong<br>Purwakarta</p>
+          <p><strong>Phone:</strong> +62 838-1714-4008</p>
+          <p><strong>Email:</strong> denisubianto74@admin.smk.belajar.id</p>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>© Copyright <strong>XII PPLG II</strong> | All Rights Reserved</p>
+        <p>Designed by <a href="#">Abdulrmn</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
